@@ -3,7 +3,7 @@ pipeline {
     stages {
         stage('Clone Repository') {
             steps {
-                git branch: 'main', url: '{your github repo url here}'
+                git branch: 'main', url: 'https://github.com/fusio10/qa-training.git'
             }
         }
         stage('Install Terraform') {
@@ -51,3 +51,4 @@ pipeline {
         }
     }
 }
+
